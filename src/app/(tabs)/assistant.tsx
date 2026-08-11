@@ -161,7 +161,7 @@ export default function AssistantScreen() {
     await sendMessage(input)
   }
 
-  const restingBottomPadding = insets.bottom + BottomTabInset + Spacing.four
+  const restingBottomPadding = insets.bottom + BottomTabInset 
   const activeBottomPadding = keyboardHeight + BottomTabInset + Spacing.four
 
   return (
@@ -414,7 +414,7 @@ const styles = StyleSheet.create({
     gap: Spacing.two,
     marginHorizontal: Spacing.three,
     marginTop: Spacing.three,
-    marginBottom: Spacing.three,
+    
     padding: Spacing.two,
     borderRadius: Spacing.four,
     borderWidth: StyleSheet.hairlineWidth,
